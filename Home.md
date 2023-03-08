@@ -5,23 +5,23 @@ Fruits
 2. [High Sugar Fruits](#High-Sugar-Fruits)
 3. [Dirty Dozen Fruits](#Dirty-Dozen-Fruits)
 
+https://github.com/griffithkiana/KGriffith_Portfolio.git
 
-
-# Low Sugar Fruits
+## Low Sugar Fruits
 |Fruit|Blueberries|Rasberries|Blackberries|
 ---|---|---|---|
 |Sugar (g/cup)|6|7|8|
 
-## More About Blueberries
-## More About Rasberries
-## More About Strawberries
+#### More About Blueberries
+#### More About Rasberries
+#### More About Strawberries
 
-# High Sugar Fruits
+## High Sugar Fruits
 |Fruit|Mango|Pineapple|Kiwi|Peach|
 ---|---|---|---|---|
 |Sugar (g/cup)|10|12|14|17|
 
-# Dirty Dozen Fruits
+## Dirty Dozen Fruits
 ## Below is a breakdown of all the fruits on the Dirty Dozen:
 
 |Fruit|Strawberries|Apples|Grapes|Cherries|
