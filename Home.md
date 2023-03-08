@@ -7,6 +7,8 @@ Fruits
 
 ![image](https://user-images.githubusercontent.com/127266168/223627580-c30f3a0e-8227-46e8-a38e-3e5cbb0ea9e4.png)
 
+![image](https://github.com/griffithkiana/KGriffith_Portfolio.git)
+
 
 ## Low Sugar Fruits
 |Fruit|Blueberries|Rasberries|Blackberries|
