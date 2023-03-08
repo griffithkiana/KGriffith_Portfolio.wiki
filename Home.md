@@ -9,6 +9,8 @@ Fruits
 
 ![image](https://github.com/griffithkiana/KGriffith_Portfolio.git)
 
+![image](https://github.com/griffithkiana/KGriffith_Portfolio/blob/main/Mango.jpeg)
+
 
 ## Low Sugar Fruits
 |Fruit|Blueberries|Rasberries|Blackberries|
