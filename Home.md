@@ -5,7 +5,8 @@ Fruits
 2. [High Sugar Fruits](#High-Sugar-Fruits)
 3. [Dirty Dozen Fruits](#Dirty-Dozen-Fruits)
 
-https://github.com/griffithkiana/KGriffith_Portfolio.git
+![image](https://user-images.githubusercontent.com/127266168/223627580-c30f3a0e-8227-46e8-a38e-3e5cbb0ea9e4.png)
+
 
 ## Low Sugar Fruits
 |Fruit|Blueberries|Rasberries|Blackberries|
