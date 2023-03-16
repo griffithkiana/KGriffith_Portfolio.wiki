@@ -34,6 +34,13 @@ Fruits
 |Sugar (g/cup)|9|4|6|12|
 
 
+Links to Youtube Video:
+<div align="left">
+      <a href="https://www.youtube.com/watch?v=m9asgaLAMlM">
+         <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
+      </a>
+</div>
+
 For more information, you can contact us at [welovefruits@wellness.ca](mailto:kiana.griffith@hotmail.com)
 
 [jordan.stanchev@jpdocu.com](mailto:jordan.stanchev@jpdocu.com)
